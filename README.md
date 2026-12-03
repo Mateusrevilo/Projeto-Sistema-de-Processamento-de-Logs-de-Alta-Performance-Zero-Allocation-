@@ -1,4 +1,4 @@
-# Projeto-Sistema-de-Processamento-de-Logs-de-Alta-Performance-Zero-Allocation-
+
 # Projeto: Sistema de Processamento de Logs de Alta Performance (Zero Allocation)
 
 ## 1. Cenário
